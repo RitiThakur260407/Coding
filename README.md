@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/RitiThakur260407/Coding/tree/master/0213-house-robber-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/RitiThakur260407/Coding/tree/master/0240-search-a-2d-matrix-ii) |
 | [0260-single-number-iii](https://github.com/RitiThakur260407/Coding/tree/master/0260-single-number-iii) |
+| [0268-missing-number](https://github.com/RitiThakur260407/Coding/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/RitiThakur260407/Coding/tree/master/0283-move-zeroes) |
 | [0322-coin-change](https://github.com/RitiThakur260407/Coding/tree/master/0322-coin-change) |
 | [0403-frog-jump](https://github.com/RitiThakur260407/Coding/tree/master/0403-frog-jump) |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/RitiThakur260407/Coding/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/RitiThakur260407/Coding/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/RitiThakur260407/Coding/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/RitiThakur260407/Coding/tree/master/0268-missing-number) |
 | [0424-longest-repeating-character-replacement](https://github.com/RitiThakur260407/Coding/tree/master/0424-longest-repeating-character-replacement) |
 | [0560-subarray-sum-equals-k](https://github.com/RitiThakur260407/Coding/tree/master/0560-subarray-sum-equals-k) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/RitiThakur260407/Coding/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
@@ -102,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/RitiThakur260407/Coding/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/RitiThakur260407/Coding/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/RitiThakur260407/Coding/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/RitiThakur260407/Coding/tree/master/0268-missing-number) |
 | [0435-non-overlapping-intervals](https://github.com/RitiThakur260407/Coding/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/RitiThakur260407/Coding/tree/master/0455-assign-cookies) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/RitiThakur260407/Coding/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -235,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/RitiThakur260407/Coding/tree/master/0162-find-peak-element) |
 | [0222-count-complete-tree-nodes](https://github.com/RitiThakur260407/Coding/tree/master/0222-count-complete-tree-nodes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/RitiThakur260407/Coding/tree/master/0240-search-a-2d-matrix-ii) |
+| [0268-missing-number](https://github.com/RitiThakur260407/Coding/tree/master/0268-missing-number) |
 | [0410-split-array-largest-sum](https://github.com/RitiThakur260407/Coding/tree/master/0410-split-array-largest-sum) |
 | [0704-binary-search](https://github.com/RitiThakur260407/Coding/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/RitiThakur260407/Coding/tree/master/0875-koko-eating-bananas) |
@@ -254,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0222-count-complete-tree-nodes](https://github.com/RitiThakur260407/Coding/tree/master/0222-count-complete-tree-nodes) |
 | [0231-power-of-two](https://github.com/RitiThakur260407/Coding/tree/master/0231-power-of-two) |
 | [0260-single-number-iii](https://github.com/RitiThakur260407/Coding/tree/master/0260-single-number-iii) |
+| [0268-missing-number](https://github.com/RitiThakur260407/Coding/tree/master/0268-missing-number) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/RitiThakur260407/Coding/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/RitiThakur260407/Coding/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Divide and Conquer
@@ -296,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/RitiThakur260407/Coding/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/RitiThakur260407/Coding/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/RitiThakur260407/Coding/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/RitiThakur260407/Coding/tree/master/0268-missing-number) |
 | [1248-count-number-of-nice-subarrays](https://github.com/RitiThakur260407/Coding/tree/master/1248-count-number-of-nice-subarrays) |
 ## Recursion
 |  |
