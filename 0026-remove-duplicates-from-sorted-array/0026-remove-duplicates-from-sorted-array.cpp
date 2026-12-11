@@ -2,13 +2,22 @@ class Solution {
 public:
     int removeDuplicates(vector<int>& nums) {
         int n = nums.size();
-        int unique = 1;
-        for (int i = 1; i < n; i++) {
-            if (nums[i - 1] != nums[i]) {
-                nums[unique] = nums[i];
-                unique++;
-            }
+
+        set<int> st;
+        for (int i = 0; i < n; i++) {
+            st.insert(nums[i]);
         }
-        return unique;
+
+        int k = st.size();
+
+        vector<int> arr;
+
+        for (auto it : st) {
+            arr.push_back(it);
+        }
+
+        nums = arr;
+
+        return k;
     }
 };
