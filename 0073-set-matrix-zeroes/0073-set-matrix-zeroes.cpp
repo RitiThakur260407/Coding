@@ -1,31 +1,51 @@
 class Solution {
 public:
     void setZeroes(vector<vector<int>>& matrix) {
-        int m = matrix.size() ;
-        int n = matrix[0].size() ;
+        int m = matrix.size();
+        int n = matrix[0].size();
 
-        vector<int> rows(m,0) , columns(n,0) ;
+        int col0 = 1;
 
-        for(int i = 0 ; i < m ; i++)
-        {
-            for(int j = 0 ; j < n ; j++)
-            {
-                if(matrix[i][j] == 0)
-                {
-                    rows[i] = 1 ;
-                    columns[j] = 1 ;
+        for (int i = 0; i < m; i++) {
+            if (matrix[i][0] == 0) {
+                col0 = 0;
+                break;
+            }
+        }
+
+        for (int i = 0; i < n; i++) {
+            if (matrix[0][i] == 0) {
+                matrix[0][0] = 0;
+                break ;
+            }
+        }
+
+        for (int i = 1; i < m; i++) {
+            for (int j = 1; j < n; j++) {
+                if (matrix[i][j] == 0) {
+                    matrix[i][0] = 0;
+                    matrix[0][j] = 0;
                 }
             }
-        } 
+        }
 
-        for(int i = 0 ; i < m ; i++)
-        {
-            for(int j = 0 ; j < n ; j++)
-            {
-                if((rows[i] == 1) || (columns[j] == 1))
-                {
-                    matrix[i][j] = 0 ;
+        for (int i = 1; i < m; i++) {
+            for (int j = 1; j < n; j++) {
+                if ((matrix[i][0] == 0) || (matrix[0][j] == 0)) {
+                    matrix[i][j] = 0;
                 }
+            }
+        }
+
+        for (int i = 0; i < n; i++) {
+            if (matrix[0][0] == 0) {
+                matrix[0][i] = 0;
+            }
+        }
+
+        for (int i = 0; i < m; i++) {
+            if (col0 == 0) {
+                matrix[i][0] = 0;
             }
         }
     }
