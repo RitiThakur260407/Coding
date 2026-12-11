@@ -3,27 +3,31 @@ public:
     int majorityElement(vector<int>& nums) {
         int n = nums.size();
 
-        sort(nums.begin(), nums.end());
+        int f = 0, majority = -1;
 
-        int f = 1, max_f = 1, majority = nums[0];
+        for (int i = 0; i < n; i++) {
+            if (f == 0) {
+                majority = nums[i];
+            }
 
-        for (int i = 1; i < n; i++) {
-            if (nums[i] == nums[i - 1]) {
+            if (majority == nums[i]) {
                 f++;
             } else {
-                if (max_f < f) {
-                    max_f = f;
-                    majority = nums[i - 1];
-                    f = 1;
-                }
+                f--;
             }
         }
 
-        if (max_f < f) {
-            max_f = f;
-            majority = nums[n - 1];
+        f = 0;
+        for (int i = 0; i < n; i++) {
+            if (nums[i] == majority) {
+                f++;
+            }
         }
 
-        return majority;
+        if (f > n / 2) {
+            return majority;
+        }
+
+        return -1;
     }
 };
