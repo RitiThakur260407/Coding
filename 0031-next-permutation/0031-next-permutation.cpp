@@ -2,30 +2,36 @@ class Solution {
 public:
     void nextPermutation(vector<int>& nums) {
         int n = nums.size() ;
-        int breakpoint = -1 ;
-        for(int i = n-2 ; i >= 0 ; i--)
+
+        int tp = -1 ;
+        for(int i = n-2 ; i >= 0 ;i--)
         {
             if(nums[i] < nums[i+1])
             {
-                breakpoint = i ;
+                tp = i ;
                 break ;
             }
         }
-        if(breakpoint == -1)
+
+        if(tp == -1)
         {
             sort(nums.begin(),nums.end()) ;
         }
         else
         {
-            for(int i = n-1 ; i > breakpoint ; i--)
+            int first_large ;
+            for(int i = n-1 ; i > tp ; i--)
             {
-                if(nums[i] > nums[breakpoint])
+                if(nums[i] > nums[tp])
                 {
-                    swap(nums[i],nums[breakpoint]) ;
+                    first_large = i ;
                     break ;
                 }
             }
-            sort(nums.begin()+breakpoint+1,nums.end()) ;
+
+            swap(nums[first_large],nums[tp]) ;
+
+            sort(nums.begin()+tp+1 , nums.end()) ;
         }
     }
 };
