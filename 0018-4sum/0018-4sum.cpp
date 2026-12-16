@@ -4,19 +4,17 @@ public:
         int n = nums.size();
 
         sort(nums.begin(), nums.end());
-
-        set<vector<int>> st;
         vector<vector<int>> ans;
 
         for (int i = 0; i < n; i++) {
 
-            if((i > 0) && (nums[i] == nums[i-1]))
-            continue ;
+            if ((i > 0) && (nums[i] == nums[i - 1]))
+                continue;
 
             for (int j = i + 1; j < n; j++) {
 
-                if((j > i+1) && (nums[j] == nums[j-1]))
-                continue ;
+                if ((j > i + 1) && (nums[j] == nums[j - 1]))
+                    continue;
 
                 int start = j + 1, end = n - 1;
                 while (start < end) {
@@ -25,9 +23,19 @@ public:
                     if (sum == target) {
                         vector<int> quad = {nums[i], nums[j], nums[start],
                                             nums[end]};
-                        st.insert(quad);
+
+                        ans.push_back(quad);
                         start++;
                         end--;
+                        while ((start < end) &&
+                               (nums[start] == nums[start - 1])) {
+                            start++;
+                        }
+
+                        while ((start < end) && (nums[end] == nums[end + 1])) {
+                            end--;
+                        }
+
                     } else if (sum < target) {
                         start++;
                     } else {
@@ -35,10 +43,6 @@ public:
                     }
                 }
             }
-        }
-
-        for (auto it : st) {
-            ans.push_back(it);
         }
 
         return ans;
