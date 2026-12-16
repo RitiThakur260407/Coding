@@ -3,8 +3,6 @@ public:
     vector<vector<int>> fourSum(vector<int>& nums, int target) {
         int n = nums.size() ;
 
-        sort(nums.begin(),nums.end()) ;
-
         set<vector<int>> st ;
         vector<vector<int>> ans ;
 
